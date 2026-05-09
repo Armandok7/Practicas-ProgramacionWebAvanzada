@@ -1,0 +1,41 @@
+body{
+    background-color: #ead2d2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+button{
+    padding: 10px 20px;
+    display: block;
+    margin: 20px auto;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#area #circunferencia {
+    margin: 20px auto;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    
+}
+
+#radio {
+    margin: 30px auto;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
+
+label {
+    font-size: 18px;
+    color: #333;
+}
